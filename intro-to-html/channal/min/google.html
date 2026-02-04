@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    position: relative;
+    height: 100vh;
+    font-family: sans-serif;
+}
+
+/* Everything else stays in top-left by default */
+
+/* Centered logo */
+.logo {
+    position: absolute;
+    top: 45px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Search bar at bottom center */
+.search-bar {
+    position: absolute;
+    top: 120px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 20px;
+    width: 350px;
+    height: 40px;
+    border-radius: 360px;
+    border: 2px solid #b4b4b4;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    padding: 0 18px;
+    background-color: #f9f9f9;
+}
+</style>
+</head>
+<body>
+
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/1200px-Google_%22G%22_logo.svg.png" height="60">
+<input class="search-bar" type="text" placeholder="search">
+<p style="color: blue; font-size: 16px;">
+  This is a paragraph with inline styles.
+</p>
+
+</body>
+</html>

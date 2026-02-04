@@ -1,0 +1,78 @@
+   
+    .search-bar{
+      flex: 1;
+      font-size: 16px;
+      width: 163.667px; 
+      height: 36px;
+      border-radius: 1px;
+   border-style: solid;
+    margin-left: -1px;
+    background-color:   rgb(255, 255, 255);
+        border: 1px solid rgb(204, 204, 204);
+    }
+    .search-bar::placeholder{
+      font-family:Roboto,Arial ;
+      font-size: 16px;
+    }
+
+    .header{
+      height: 55px;
+      display: flex;
+      flex-direction: row;
+      justify-content:space-between ;
+    }
+    .left-section{
+      display: flex;
+      align-items: center;
+  
+ 
+    }
+.youtube-logo{
+height: 20px;
+margin-left: 24px;
+margin-right: 24;
+}
+.hamburger-menu{
+height: 24px;
+margin-left: 24px;
+margin-right: 24;}
+
+     .middle-section{
+    
+      flex: 1;
+      margin-left: 65px;
+      margin-right: 35px;
+      display: flex;
+      align-items: center;
+     
+    }
+    .right-section{
+      background-color: antiquewhite;
+width: 200px;
+    }
+    .voice-search{
+  height: 40px;
+  width: 40px;
+  border-radius: 100px;
+  margin-left: 10px;
+  border: none;
+  
+    background-color: rgb(248, 248, 248);
+    }
+    .search{
+height: 40px;
+width: 65px;
+ border: 1px solid rgb(204, 204, 204);
+ 
+    background-color: rgb(247, 247, 247);
+     }
+     .voicesearch-photo {
+   margin-top: 4px;
+    height: 24px;
+}
+
+      .search-photo{
+        
+    height: 25px;
+    margin-top: 4px;
+      }
